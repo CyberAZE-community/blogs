@@ -7,6 +7,7 @@ CyberAZE community üzvləri tərəfindən yazılmış bloqların indeksi
 - [Educational Malware Development](#educational-malware-development)
 - [Kernel & Exploit Development](#kernel--exploit-development)
 - [Malware Analysis & Reverse Engineering](#malware-analysis--reverse-engineering)
+- [Hardware & IoT Security](#hardware--iot-security)
 - [OSINT](#osint)
 - [Video & Talks](#video--talks)
 
@@ -34,6 +35,10 @@ CyberAZE community üzvləri tərəfindən yazılmış bloqların indeksi
 ## Malware Analysis & Reverse Engineering
 
 - [Wanna Cry reverse engineering](https://medium.com/@1dont/wanna-cry-reverse-engineering-c24063419892) - WannaCry ransomware-in Ghidra/IDA/x64dbg ilə analizi. CryptoAPI sui-istifadəsi, persistence mexanizmi, kill-switch.
+
+## Hardware & IoT Security
+
+- [Reolink Duo 3V PoE firmware təhlükəsizlik araşdırması](https://github.com/elcnqlyv/reolink-duo-3v-poe-pentest/blob/main/README.az.md) - Reolink Duo 3V PoE kamerasının firmware-inin offline analizi və CRC-32 ilə qorunan unsigned `.paks` image-in vendor updater tərəfindən qəbul edilməsi.
 
 ## OSINT
 
